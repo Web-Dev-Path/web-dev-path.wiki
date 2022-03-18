@@ -2,7 +2,7 @@
 
 Here we're documenting things we find important to our project in a way that anyone who decides to join us can start collaborating more independently.
 
-Before [getting started](https://github.com/Web-Dev-Path/web-dev-path/wiki/Getting-Started) and cloning the project locally, let's learn why the project was created and how it intends to help junior developers to feel more confident by learning how to work collaboratively in an Open Source program developed for newbies in the dev world.
+Before [getting started](https://github.com/Web-Dev-Path/web-dev-path/wiki/Getting-Started) and cloning the project locally, let's learn why it was created and how it intends to help junior developers to feel more confident by learning how to work collaboratively in an Open Source program developed for newbies in the web dev world.
 
 The Web Dev Path project was idealized in 2020 in consequence of many conversations with aspirant web developers as well as by considering some personal experiences. When talking to other junior developers, it was evident the lack of practical experience with version control in a team dynamic was making their integration in a professional environment harder. Most of those new graduates used a version control feature, such as GitHub or Bitbucket, as a repository for their personal projects where they were the only participants. So, all that “branch out and PR review” enriching process was completely unknown to them. That happened to be a problem either for being considered for “junior” positions and after being hired because, in most cases, their team lead was a very, very busy senior developer…
 
