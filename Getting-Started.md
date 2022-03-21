@@ -7,7 +7,7 @@ Let's explain how to clone the project locally, instal the dependencies, and run
 
 ## Taking a look at the available issues
 
-- explain what an issue is and how to interpret it, assign yourself, and ask for help before getting started
+- explain what an issue is and how to interpret it, assign yourself (pictures), and ask for help before getting started
 
 ## Coding your solution
 
