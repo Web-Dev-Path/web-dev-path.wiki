@@ -2,4 +2,6 @@
 
 [Getting Started](https://github.com/Web-Dev-Path/web-dev-path/wiki/Getting-Started)
 
-[Cloning the repo](https://github.com/Web-Dev-Path/web-dev-path/wiki/How-to-clone-a-repo)
+[Cloning the Repo](https://github.com/Web-Dev-Path/web-dev-path/wiki/How-to-clone-a-repo)
+
+[Starting the Process](https://github.com/Web-Dev-Path/web-dev-path/wiki/Starting-the-process)
