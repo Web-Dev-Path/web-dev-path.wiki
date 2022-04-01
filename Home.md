@@ -10,11 +10,8 @@ Another problem found out is that collaborating with open-source projects, the w
 
 Therefore, the project's main goals are:
 
-* Providing a safe space for juniors to learn how to communicate in a simulated professional environment.
+- Providing a safe space for juniors to learn how to communicate in a simulated professional environment.
 
-* Offer more detailed tasks ([Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)) to help create the logic mindset in a structured project and guidance during the feature development, which is done by following the most common market good practices, such as, always [branching out](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches) and submitting your solution through a well-documented [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) (PR)
+- Offer more detailed tasks ([Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)) to help create the logic mindset in a structured project and guidance during the feature development, which is done by following the most common market good practices, such as, always [branching out](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches) and submitting your solution through a well-documented [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) (PR)
 
 To do so, we’re coding [a platform](https://www.webdevpath.co/) in [Next.js](https://nextjs.org/). In the short term, we intend to have a blog where the participants can post anything related to web development. The ultimate purpose tough is to make this platform a portal where Non-Profit Organizations can find support for their web products. That way, new graduates can gain some experience while helping a good cause.
-
-
-
