@@ -1,12 +1,14 @@
 ## Getting started - Technical: How to clone a repo
 
+https://www.loom.com/share/a66d9ca241694a3ea1e5cec79fbe35ac
+
 1. Navigate to the project page on GitHub: https://github.com/Web-Dev-Path
 
 2. Click into the web-dev-path project page: https://github.com/Web-Dev-Path/web-dev-path
 
 3. Click on the green “Code” button, to the left of the About section.
 
-4. Once you’ve clicked on the “Code” button, copy the link - either HTTPS, or SSH if you have it set up. It should look something like this: *https://github.com/Web-Dev-Path/web-dev-path.git* for HTTPS, or *git@github.com:Web-Dev-Path/web-dev-path.git* for SSH.
+4. Once you’ve clicked on the “Code” button, copy the link - either HTTPS, or SSH if you have it set up. It should look something like this: `https://github.com/Web-Dev-Path/web-dev-path.git` for HTTPS, or `git@github.com:Web-Dev-Path/web-dev-path.git` for SSH.
 
 5. Open up your Terminal, and navigate to the folder you’d like to hold the repo in. We recommend creating a folder for your projects, and perhaps creating a Web Dev Path folder to house the project.
    ⋅⋅⋅- If your project folder is named web-dev-path, do the command `cd web-dev-path` to make sure you’re inside the folder.
