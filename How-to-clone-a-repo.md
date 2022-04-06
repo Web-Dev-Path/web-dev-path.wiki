@@ -22,4 +22,4 @@ https://www.loom.com/share/a66d9ca241694a3ea1e5cec79fbe35ac
 
 8. Next, install dependencies. Since we’re using the Yarn package manager for this project, type in `yarn install` to create the `yarn.lock` file.
 
-9. Finally, to run the project, enter in `yarn`. The project should start on your localhost:3010, and you can begin!
+9. Finally, to run the project, enter in `yarn run dev`. The project should start on your localhost:3010, and you can begin!

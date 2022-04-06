@@ -1,4 +1,4 @@
-# Getting started - Process
+# Starting the Process - Picking up an Issue
 
 1. Navigate to the project’s repository on Github.
 
@@ -23,4 +23,4 @@
 
 9. Once you’ve finished with your code, `git checkout master` back into the master branch, and `git pull` to make sure your local repo is up to date with the remote repo. Then, `git checkout [branch-name]` back to your feature branch, and `git merge master` to merge the updated changes.
 
-10. Create a Pull Request! If you need instructions, see the Pull Requests portion of this Wiki.
+10. Create a Pull Request! If you need instructions, see the [Creating a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Creating-a-pull-request) page.
