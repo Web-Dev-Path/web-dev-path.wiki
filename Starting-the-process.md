@@ -1,6 +1,6 @@
 ## Starting the Process - Picking up an Issue
 
-You can watch the tutorial on [YouTube](https://www.youtube.com/watch?v=lLcTYgg_khw)
+You can also watch the tutorial on [YouTube](https://www.youtube.com/watch?v=lLcTYgg_khw).
 
 1. Navigate to the project's repository on Github.
 
