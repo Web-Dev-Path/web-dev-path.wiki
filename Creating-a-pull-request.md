@@ -38,10 +38,16 @@ Answer the questions that come up by default. For reference, these are the quest
 
 <br />
 
-### About DRAFT Pull Requests
+## About DRAFT Pull Requests
 
-GitHub also provides a way of submitting your code before it is ready for review, the DRAFT Pull Requests. That is useful to get support or clarify points with the team and.
+GitHub also provides a way of submitting your code before it is ready for review, the DRAFT Pull Requests. That is useful to get support or clarify points with the team.
 
 Please create a DRAFT PR instead of a regular one in case you are still working with your feature and add the label work in progress. No reviewer should be added to the PR until it is ready for review.
 
 You can also watch the tutorial on [YouTube](https://www.youtube.com/watch?v=hkUCivVXSwU).
+
+<br />
+
+![Draft-PR-option](https://user-images.githubusercontent.com/20016897/168682143-2f896931-18d1-45b1-8ff2-05ac468a77e0.png)
+
+
