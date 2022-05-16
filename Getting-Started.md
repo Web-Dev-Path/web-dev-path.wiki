@@ -1,4 +1,4 @@
-# Welcome to the project!
+## Welcome to the project!
 
 To get familiar with the version control process in a team environment, please take a look at the following tutorials and make sure you understand them before picking an issue or submitting your solution. Feedback and questions are more than welcome! Just ping on Slack!
 

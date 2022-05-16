@@ -1,4 +1,4 @@
-# Creating a Pull Request
+## Creating a Pull Request
 
 You can watch the tutorial on [YouTube](https://www.youtube.com/watch?v=uke17lWJH3w&t=9s)
 

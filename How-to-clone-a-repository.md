@@ -1,4 +1,4 @@
-# How to clone the project repository
+## How to clone the project repository
 
 You can watch the tutorial on [YouTube](https://www.youtube.com/watch?v=Pqf1XPrMdQ0&t=3s)
 
