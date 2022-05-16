@@ -1,10 +1,12 @@
 # Starting the Process - Picking up an Issue
 
-1. Navigate to the project’s repository on Github.
+https://www.youtube.com/watch?v=lLcTYgg_khw
 
-2. Click on the “Issues” tab.
+1. Navigate to the project's repository on Github.
 
-3. Here, you’ll see any Open issues by default. Feel free to navigate around the “Closed” tab to see what previous Issues were, and what the tasks were for these issues.
+2. Click on the 'Issues' tab.
+
+3. Here, you'll see any Open issues by default. Feel free to navigate around the "Closed" tab to see what previous Issues were, and what the tasks were for these issues.
 
 4. Click into an Open issue and have a read through the tasks required in the request, and ask if you have any questions.
 
@@ -23,4 +25,4 @@
 
 9. Once you’ve finished with your code, `git checkout master` back into the master branch, and `git pull` to make sure your local repo is up to date with the remote repo. Then, `git checkout [branch-name]` back to your feature branch, and `git merge master` to merge the updated changes.
 
-10. Create a Pull Request! If you need instructions, see the [Creating a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Creating-a-pull-request) page.
+10. Create a Pull Request! If you need instructions, see the [Creating a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Creating-a-Pull-Request) page.

@@ -1,6 +1,6 @@
-## Getting started - Technical: How to clone a repo
+## How to clone the project repository
 
-https://www.loom.com/share/a66d9ca241694a3ea1e5cec79fbe35ac
+https://www.youtube.com/watch?v=Pqf1XPrMdQ0&t=3s
 
 1. Navigate to the project page on GitHub: https://github.com/Web-Dev-Path
 
@@ -18,8 +18,8 @@ https://www.loom.com/share/a66d9ca241694a3ea1e5cec79fbe35ac
 
 7. `cd [folder-name]` into the project and if you like, enter in the shortcut `code .` to open up the project on VSCode.
 
-   - If the `code .` command does not work, open up the command palette in VS Code and type in “Shell Command: Install ‘code’ command in PATH”.
+   - If the `code .` command does not work, open up the command palette in VS Code and type in "Shell Command: Install ‘code’ command in PATH".
 
 8. Next, install dependencies. Since we’re using the Yarn package manager for this project, type in `yarn install` to create the `yarn.lock` file.
 
-9. Finally, to run the project, enter in `yarn run dev`. The project should start on your localhost:3010, and you can begin!
+9. Finally, to run the project, enter in `yarn run dev` (for Windows) or `yarn run dev-mac` (for macOS). The project should start on your localhost:3010, and you can begin!
