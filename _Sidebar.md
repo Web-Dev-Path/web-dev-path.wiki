@@ -7,3 +7,5 @@
 [Picking up an Issue](https://github.com/Web-Dev-Path/web-dev-path/wiki/Starting-the-process)
 
 [Creating a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Creating-a-Pull-Request)
+
+[Resources](https://github.com/Web-Dev-Path/web-dev-path/wiki/Resources)
