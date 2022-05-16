@@ -25,3 +25,9 @@ Answer the questions that come up by default. For reference, these are the quest
 - Were there any complications while making this change?
 - How did you verify this change?
 - When should this be merged?
+
+6. Now it is time to assign yourself to the PR, we're responsible for merging it before it gets properly reviewed (attached), and linking the PR with its issue so that once the PR is merged, the issue is automatically closed (attached)
+
+![assign-yourself-link-issue](https://user-images.githubusercontent.com/20016897/168679276-da7b29df-ccc2-4871-aa03-8fba3464276b.png)
+
+![draft-thumb](https://user-images.githubusercontent.com/20016897/168679344-4967fe61-f773-4964-80ec-ef34c881f00b.png)
