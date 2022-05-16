@@ -1,6 +1,6 @@
-## How to clone the project repository
+# How to clone the project repository
 
-https://www.youtube.com/watch?v=Pqf1XPrMdQ0&t=3s
+You can watch the tutorial on [YouTube](https://www.youtube.com/watch?v=Pqf1XPrMdQ0&t=3s)
 
 1. Navigate to the project page on GitHub: https://github.com/Web-Dev-Path
 

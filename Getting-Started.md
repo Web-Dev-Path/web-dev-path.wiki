@@ -1,16 +1,9 @@
-## Cloning the project locally
+# Welcome to the project!
 
-Let's explain how to clone the project locally, instal the dependencies, and run it!
+To get familiar with the version control process in a team environment, please take a look at the following tutorials and make sure you understand them before picking an issue or submitting your solution. Feedback and questions are more than welcome! Just ping on Slack!
 
-- and add a video showing the process on Visual Studio Code
-- explain the importance of understanding the codebase
+- [Cloning the Repository](https://github.com/Web-Dev-Path/web-dev-path/wiki/How-to-clone-a-repository)
 
-## Taking a look at the available issues
+- [Picking up an Issue](https://github.com/Web-Dev-Path/web-dev-path/wiki/Starting-the-process)
 
-- explain what an issue is and how to interpret it, assign yourself, and ask for help before getting started
-
-## Coding your solution
-
-- branching out to create a Pull Request
-- explain what a PR is and some techniques of coding, asking for help and first review of your code
-- submitting the PR (commands and video)
+- [Creating a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Creating-a-Pull-Request)

@@ -2,8 +2,8 @@
 
 [Getting Started](https://github.com/Web-Dev-Path/web-dev-path/wiki/Getting-Started)
 
-[Cloning the Repo](https://github.com/Web-Dev-Path/web-dev-path/wiki/How-to-clone-a-repo)
+[Cloning the Repository](https://github.com/Web-Dev-Path/web-dev-path/wiki/How-to-clone-a-repository)
 
 [Picking up an Issue](https://github.com/Web-Dev-Path/web-dev-path/wiki/Starting-the-process)
 
-[Creating a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Creating-a-pull-request)
+[Creating a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Creating-a-Pull-Request)

@@ -1,6 +1,6 @@
 # Creating a Pull Request
 
-https://www.youtube.com/watch?v=uke17lWJH3w&t=9s
+You can watch the tutorial on [YouTube](https://www.youtube.com/watch?v=uke17lWJH3w&t=9s)
 
 1. Once you have your work done in your branch, it's time to do the first review locally, which means checking the files you've changed to make sure:
 
