@@ -1,4 +1,4 @@
-## Method1: Export to a file
+## Method 1: Export to a file
 
 1. Login to your figma account
 2. Select the image, on the right sidebar, select the `Export` tab
@@ -7,7 +7,7 @@
    [![](https://i.imgur.com/sbO6Viam.jpg)](https://i.imgur.com/sbO6Via.png)
 4. Select the size and file format, then press the `Export` button, the file will be **_saved to your computer_**.
 
-## Method2: Copy/Paste As
+## Method 2: Copy/Paste As
 
 1. Select the image, right click on the image
 2. Select Copy/Paste As
