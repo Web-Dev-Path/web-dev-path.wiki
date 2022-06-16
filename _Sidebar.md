@@ -10,4 +10,6 @@
 
 [Reviewing a Pull Request](https://github.com/Web-Dev-Path/web-dev-path/wiki/Reviewing-a-Pull-Request)
 
+[Exporting Images from Figma](https://github.com/Web-Dev-Path/web-dev-path/wiki/Exporting-images-from-figma.md)
+
 [Resources](https://github.com/Web-Dev-Path/web-dev-path/wiki/Resources)
