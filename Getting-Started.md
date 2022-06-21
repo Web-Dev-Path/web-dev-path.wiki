@@ -18,4 +18,6 @@ Feedback and questions are more than welcome! Just ping on Slack!
 
 - [Exporting Images from Figma](https://github.com/Web-Dev-Path/web-dev-path/wiki/Exporting-Images-from-Figma)
 
+[FAQ](https://github.com/Web-Dev-Path/web-dev-path/wiki/FAQ)
+
 - [Resources (courses, tutorials)](https://github.com/Web-Dev-Path/web-dev-path/wiki/Resources)
