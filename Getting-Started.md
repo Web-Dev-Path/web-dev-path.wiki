@@ -2,7 +2,7 @@
 
 To get familiar with the version control process in a team environment, please take a look at the following tutorials and make sure you understand them before picking an issue or submitting your solution.
 
-We use Visual Studio code as our IDE in this project with the [Prettier extension](https://prettier.io/) as our default formatter as explained [here](https://github.com/Web-Dev-Path/web-dev-path/issues/67). Please make sure you have that Prettier installed and configured before getting started with a task.
+We use [Visual Studio Code](https://code.visualstudio.com/) as our [IDE](https://www.redhat.com/en/topics/middleware/what-is-ide) in this project with the [Prettier extension](https://prettier.io/) as our default formatter as explained [here](https://github.com/Web-Dev-Path/web-dev-path/issues/67). Please make sure you have that Prettier installed and configured before getting started with a task.
 
 Also, **please submit your Pull Requests (PR) from a locally cloned project**, not from a forked one since that bypasses our Netlify automation to show a preview link on the PR.
 
