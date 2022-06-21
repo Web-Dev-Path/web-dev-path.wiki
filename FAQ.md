@@ -19,7 +19,7 @@ Here we'll find a list of frequently asked questions. Please reach out to the pr
  <br/>
  <p>Using GitHub by yourself is different than using that in a team environment.</p> 
  <p>When working in a team, it's expected you know how to clone a project repository, do your own local setup, and know the processes to submit your solution in a way that communicates your ideas clearly to the other members who will review your work. It's also expected you know how to review your colleague's work.</p>
- <p>That expected skill is usually not covered in courses and, when the junior developer gets the chance to be part of a professional team, it is not uncommon for no one is available to teach that from scratch since seniors are busy folks.</p>
+ <p>That expected skill is usually not covered in courses and, when the junior developer gets the chance to be part of a professional team, it is not uncommon for no one is available to teach that from scratch since seniors are busy folks. You can definitely learn how to code by yourself with focus and discipline, but you can only learn how to do it in a team if you are a team member, right?</p>
  <p>Finally, when you learn how to use version control in a team professionally, you speed up your learning process since you then know how to communicate your struggles and solutions through a document your colleagues can understand. That document will live in the repository and it is searchable, which means that people will be able to research and pick your brain if necessary in the future.</p>
 
 </details>
