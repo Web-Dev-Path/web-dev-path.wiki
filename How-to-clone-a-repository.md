@@ -6,9 +6,9 @@ You can also watch the tutorial on [YouTube](https://www.youtube.com/watch?v=Pqf
 
 2. Click into the web-dev-path project page: https://github.com/Web-Dev-Path/web-dev-path
 
-3. Click on the green “Code” button, to the left of the About section.
+3. Click on the green 'Code' button, to the left of the About section.
 
-4. Once you’ve clicked on the “Code” button, copy the link - either HTTPS, or SSH if you have it set up. It should look something like this: `https://github.com/Web-Dev-Path/web-dev-path.git` for HTTPS, or `git@github.com:Web-Dev-Path/web-dev-path.git` for SSH.
+4. Once you've clicked on the “Code” button, copy the link - either HTTPS, or SSH if you have it set up. It should look something like this: `https://github.com/Web-Dev-Path/web-dev-path.git` for HTTPS, or `git@github.com:Web-Dev-Path/web-dev-path.git` for SSH.
 
 5. Open up your Terminal, and navigate to the folder you’d like to hold the repo in. We recommend creating a folder for your projects, and perhaps creating a Web Dev Path folder to house the project.
 
@@ -22,4 +22,6 @@ You can also watch the tutorial on [YouTube](https://www.youtube.com/watch?v=Pqf
 
 8. Next, install dependencies. Since we’re using the Yarn package manager for this project, type in `yarn install` to create the `yarn.lock` file.
 
-9. Finally, to run the project, enter in `yarn run dev` (for Windows) or `yarn run dev-mac` (for macOS). The project should start on your localhost:3010, and you can begin!
+9. If you're already a project team member, reach out to the project team lead on Slack to add the MailChimp and reCaptcha credentials you are adding to your local `.env` file.
+
+10. Finally, to run the project, enter in `yarn run dev` (for Windows) or `yarn run dev-mac` (for macOS). The project should start on your localhost:3010, and you can begin!
