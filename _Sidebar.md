@@ -7,4 +7,4 @@
 * [UX/UI Design Process Overview](https://github.com/Web-Dev-Path/web-dev-path/wiki/UX-UI-Design-Process-Overview)
 * [Exporting Images from Figma](https://github.com/Web-Dev-Path/web-dev-path/wiki/Exporting-Images-from-Figma)  
 * [FAQ](https://github.com/Web-Dev-Path/web-dev-path/wiki/FAQ)
-* [Resources](https://github.com/Web-Dev-Path/web-dev-path/wiki/Resources)
+* [Resources Related to Our Project Stack](https://github.com/Web-Dev-Path/web-dev-path/wiki/Resources-related-to-our-project-stack)
