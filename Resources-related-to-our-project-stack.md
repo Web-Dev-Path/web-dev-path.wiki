@@ -27,6 +27,7 @@ Here you will find content and resources related to our project stack.
   - _**React**_
     - [React Handbook for Beginners](https://www.freecodecamp.org/news/react-beginner-handbook/)
     - [React Functional Components, Props, and JSX – React.js Tutorial for Beginners](https://www.freecodecamp.org/news/react-components-jsx-props-for-beginners/)
+    - [Learn React for Free by Scrimba](https://scrimba.com/learn/learnreact)
     
   - _**Next.js**_
     - [Next.js crash course](https://www.youtube.com/watch?v=mTz0GXj8NN0&list=PLillGF-RfqbYeckUaD1z6nviTp31GLTH8&index=6)
