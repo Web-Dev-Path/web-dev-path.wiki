@@ -19,6 +19,10 @@ Here you will find content and resources related to our project stack.
 * **JavaScript**
 
   - [Learn JavaScript by Codecademy](https://www.codecademy.com/learn/introduction-to-javascript)
+  - [Learn JavaScript for Free by Scrimba](https://scrimba.com/learn/learnjavascript)
+  - [JavaScript Algorithms and Data Structures by FreeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
+  - [JavaScript by Exercism](https://exercism.org/tracks/javascript)
+  - [JavaScript30 - Daily Coding Challenge](https://javascript30.com/)
   
   <br />
 
@@ -28,6 +32,7 @@ Here you will find content and resources related to our project stack.
     - [React Handbook for Beginners](https://www.freecodecamp.org/news/react-beginner-handbook/)
     - [React Functional Components, Props, and JSX – React.js Tutorial for Beginners](https://www.freecodecamp.org/news/react-components-jsx-props-for-beginners/)
     - [Learn React for Free by Scrimba](https://scrimba.com/learn/learnreact)
+    - [React by FullStackOpen](https://fullstackopen.com/en/part1)
     
   - _**Next.js**_
     - [Next.js crash course](https://www.youtube.com/watch?v=mTz0GXj8NN0&list=PLillGF-RfqbYeckUaD1z6nviTp31GLTH8&index=6)
@@ -45,7 +50,7 @@ Here you will find content and resources related to our project stack.
     - [Sass Documentation](https://sass-lang.com/documentation/)
 
 
-  <br />
+
   <br />
 
 ## Books
