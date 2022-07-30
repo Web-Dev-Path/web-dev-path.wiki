@@ -10,6 +10,7 @@ Here you will find content and resources related to our project stack.
   - [Git Basis by Colt Steele](https://www.youtube.com/watch?v=USjZcfj8yxE&t=14s)
   - [Git and GitHub for Beginners - Crash Course by freeCodeCAmp](https://www.youtube.com/watch?v=RGOj5yH7evk)
   - [Version Control with Git - Free Course on Udacity](https://www.udacity.com/course/version-control-with-git--ud123)
+  - [Visualizing Git](https://git-school.github.io/visualizing-git/#free)
   - [GitHub Tutorial 2020 - Beginner's Training Guide](https://www.youtube.com/watch?v=iv8rSLsi1xo)
   - [GitHub Markdown](https://guides.github.com/features/mastering-markdown/)
   - [How to review a PR](https://www.youtube.com/watch?v=lSnbOtw4izI&t=187s)
