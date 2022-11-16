@@ -16,18 +16,6 @@ Here we'll find a list of frequently asked questions. Please [reach out](https:/
 
 <br/>
 
-### Technical details (the cool stuff 🥷 😎 )
-
-<details>
-  <summary><em>Why do I see a reCaptcha and a MailChimp error after cloning the repository locally? </em></summary>
-  <br/>
-<p>The <code>.env</code> file means "environment" and it is a file where to add the secret variables that need to live on the server. Because they're very sensitive data, we have the MailChimp and reCaptcha credentials there, they're never committed to the repository. You will see that is being "ignored" on the <code>.gitignore</code> file.</p>
- <p>Without adding those credentials, when running the project locally, you notice some MailChimp console errors and both MailChimp and reCaptcha don't work.</p>
- <p>Once you're a project team member, please reach out to the project team lead on Slack to get those credentials.</p>
-</details>
-
-<br/>
-
 <details>
   <summary><em>Why does the project purpose to offer guidance on using version control in a team environment instead of just 1:1 mentorship?</em></summary>
  <br/>
@@ -36,4 +24,15 @@ Here we'll find a list of frequently asked questions. Please [reach out](https:/
  <p>That expected skill is usually not covered in courses and, when the junior developer gets the chance to be part of a professional team, it is not uncommon for no one is available to teach that from scratch since seniors are busy folks. You can definitely learn how to code by yourself with focus and discipline, but you can only learn how to do it in a team if you are a team member, right?</p>
  <p>Finally, when you learn how to use version control in a team professionally, you speed up your learning process since you then know how to communicate your struggles and solutions through a document your colleagues can understand. That document will live in the repository and it is searchable, which means that people will be able to research and pick your brain if necessary in the future.</p>
 
+</details>
+<br/>
+
+### Technical details (the cool stuff 🥷 😎 )
+
+<details>
+  <summary><em>Why do I see a reCaptcha and a MailChimp error after cloning the repository locally? </em></summary>
+  <br/>
+<p>The <code>.env</code> file means "environment" and it is a file where to add the secret variables that need to live on the server. Because they're very sensitive data, we have the MailChimp and reCaptcha credentials there, they're never committed to the repository. You will see that is being "ignored" on the <code>.gitignore</code> file.</p>
+ <p>Without adding those credentials, when running the project locally, you notice some MailChimp console errors and both MailChimp and reCaptcha don't work.</p>
+ <p>Once you're a project team member, please reach out to the project team lead on Slack to get those credentials.</p>
 </details>
