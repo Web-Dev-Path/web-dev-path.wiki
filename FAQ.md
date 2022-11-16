@@ -1,8 +1,17 @@
 ## FAQ
 
-Here we'll find a list of frequently asked questions. Please reach out to the project team lead on Slack in case you don't find the answer you are looking for here or on the other documentation pages. Feedback and new questions are welcome and appreciated!
+Here we'll find a list of frequently asked questions. Please [reach out](https://www.webdevpath.co/contact) in case you don't find the answer you are looking for here or on the other documentation pages. Feedback and new questions are welcome and appreciated!
 
 <br />
+<details>
+  <summary><em>Why this project was created?</em></summary>
+  <br/>
+<p>The <a href='https://github.com/Web-Dev-Path' target="blank">Web Dev Path</a> is an open-source initiative created in 2020 to provide a comprehensive path for tech professionals to work in a team environment.</p>
+ <p>We help UI/UX designers, web developers, and project managers starting their careers in tech understand the dynamic of working remotely and communicating through <a href='https://slack.com/' target="blank">Slack</a> to manage, design, and develop web products. To do so, we are coding a <a href='https://www.webdevpath.co/' target="blank">platform</a> in <a href='https://nextjs.org/' target="blank">Next.js</a>. The platform was designed by our UI/UX team by using <a href='https://www.figma.com/' target="blank">Figma</a> while following our design guidelines created by the team. The development team codes the features by following <a href='https://github.com/Web-Dev-Path/web-dev-path/wiki' target="blank">our development guidelines</a> based on the best practices while learning version control.</p>
+ <p>To learn more about the project, please visit <a href='https://www.webdevpath.co/' target="blank">our website</a> and <a href='https://github.com/Web-Dev-Path/web-dev-path' target="blank">GitHub repository</a>. Feel free to [reach out](https://www.webdevpath.co/contact) if you have any further questions!</p>
+</details>
+
+<br/>
 
 <details>
   <summary><em>Why do I see a reCaptcha and a MailChimp error after cloning the repository locally? </em></summary>
