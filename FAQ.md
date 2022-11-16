@@ -16,7 +16,7 @@ Here we'll find a list of frequently asked questions. Please [reach out](https:/
 
 <br/>
 
-### Technical details (the cool stuff)
+### Technical details (the cool stuff 🥷 😎 )
 
 <details>
   <summary><em>Why do I see a reCaptcha and a MailChimp error after cloning the repository locally? </em></summary>
