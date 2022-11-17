@@ -25,9 +25,20 @@ Here we'll find a list of frequently asked questions. Please [reach out](https:/
  <p>Finally, when you learn how to use version control in a team professionally, you speed up your learning process since you then know how to communicate your struggles and solutions through a document your colleagues can understand. That document will live in the repository and it is searchable, which means that people will be able to research and pick your brain if necessary in the future.</p>
 
 </details>
+
 <br/>
 
 ### Technical details (the cool stuff 🥷 😎 )
+
+<details>
+  <summary><em>How to get started with the codebase and/or the project in general? </em></summary>
+  <br/>
+<p>The first step is to read every single page of this wiki to understand if this experience is what you're looking for. Then, just reach out to our <a href="mailto:hello@webdevpath.co">email</a> telling us about your journey in the industry so far and how you think the project can help you. After that, you will be added to our Slack platform, where all the conversations happen on specific channels simulating a real company experience!</p>
+ <p>If you're a developer or a developer <em>wannabe</em>, you can also clone our repository locally to start familiarizing yourself with the codebase. Once on Slack, you'll be also added as a team member to our repository. </p>
+ <p>Don't worry if you don't understand everything at first. The plan is to make you comfortable with reading documentation, reviewing pull requests, communicating with your team, and, eventually, you will be confident enough to submit your solutions.</p>
+</details>
+
+<br/>
 
 <details>
   <summary><em>Why do I see a reCaptcha and a MailChimp error after cloning the repository locally? </em></summary>
