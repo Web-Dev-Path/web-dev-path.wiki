@@ -23,7 +23,15 @@ Here we'll find a list of frequently asked questions. Please [reach out](https:/
  <p>When working in a team, it's expected you know how to clone a project repository, do your own local setup, and know the processes to submit your solution in a way that communicates your ideas clearly to the other members who will review your work. It's also expected you know how to review your colleague's work.</p>
  <p>That expected skill is usually not covered in courses and, when the junior developer gets the chance to be part of a professional team, it is not uncommon for no one is available to teach that from scratch since seniors are busy folks. You can definitely learn how to code by yourself with focus and discipline, but you can only learn how to do it in a team if you are a team member, right?</p>
  <p>Finally, when you learn how to use version control in a team professionally, you speed up your learning process since you then know how to communicate your struggles and solutions through a document your colleagues can understand. That document will live in the repository and it is searchable, which means that people will be able to research and pick your brain if necessary in the future.</p>
+</details>
 
+<br/>
+
+<details>
+  <summary><em>What are we doing now and what are the project goals?</em></summary>
+ <br/>
+ <p>In 2022, we're finishing building <a href='https://www.webdevpath.co/' target='_blank'> our platform</a> in <a href='https://nextjs.org/' target='_blank'>Next.js</a> by adding a blog so the Web Dev Path community can share their learning journey.</p> 
+ <p>Next year, besides refactoring our codebase by implementing <a href='https://www.typescriptlang.org/' target='_blank'>TypeScript</a> and probably <a href='https://styled-components.com/' target='_blank'>styled-components</a>, we will design and code the portal where Nonprofit organizations are sharing the web projects they need help with. Our job will be to promote those projects while helping to match available tech professionals to those organizations' needs.</p>
 </details>
 
 <br/>
