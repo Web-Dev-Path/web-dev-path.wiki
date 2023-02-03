@@ -1,6 +1,6 @@
 ## Reviewing a Pull Request
 
-Please watch the following tutorial on [YouTube](https://www.youtube.com/watch?v=eC-gALx846k).
+Please watch the following tutorial on [YouTube](https://www.youtube.com/watch?v=lSnbOtw4izI).
 
 1. Once you're a project team member, you'll be able to be added or add yourself as a reviewer to any PR ready for review, which means a PR that is not a DRAFT and has no label "work in progress". Start by reading the PR description to understand the changes and why the developer considered that solution.
 
@@ -11,7 +11,7 @@ Please watch the following tutorial on [YouTube](https://www.youtube.com/watch?v
 ![review-pr-1](https://user-images.githubusercontent.com/20016897/174727205-02054fd6-bd24-4a64-9dca-768ee0808341.png)
 
 
-4. It is now time to go through every file to check for code consistency, if the code is not repetitive, and especially if that makes sense. If you don't understand the solution, please ask questions! Add any question or file comment as a "Single comment".
+4. It is now time to go through every file to check for code consistency, if the code is not repetitive, and especially if that makes sense. If you don't understand the solution, please ask questions! Add any question or file comment as "Single comment" or "Start a review".
 
   Whenever possible, add a code example or a screenshot to your dev fellow. If the comment is just a suggestion, make sure to run the branch locally and 
   test your suggestion beforehand.
