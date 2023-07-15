@@ -24,4 +24,4 @@ You can also watch the tutorial on [YouTube](https://www.youtube.com/watch?v=Pqf
 
 9. If you're already a project team member, reach out to the project team lead on Slack to add the MailChimp and reCaptcha credentials you are adding to your local `.env` file.
 
-10. Finally, to run the project, enter in `yarn run dev` (for Windows) or `yarn run dev-mac` (for macOS). The project should start on your localhost:3010, and you can begin!
+10. Finally, to run the project, enter in `yarn run dev` (for Windows) or `yarn run dev-mac` (for macOS, Linux). The project should start on your localhost:3010, and you can begin!
