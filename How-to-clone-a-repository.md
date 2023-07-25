@@ -4,7 +4,6 @@ You can also watch the tutorial on YouTube:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hkUCivVXSwU/0.jpg)](https://www.youtube.com/watch?v=hkUCivVXSwU)
 
-
 1. Navigate to the project page on GitHub: https://github.com/Web-Dev-Path
 
 2. Click into the web-dev-path project page: https://github.com/Web-Dev-Path/web-dev-path
