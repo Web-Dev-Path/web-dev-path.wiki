@@ -24,6 +24,6 @@ You can also watch the tutorial on YouTube:
 
 8. Next, install dependencies. Since we’re using the Yarn package manager for this project, type in `yarn install` to create the `yarn.lock` file.
 
-9. If you're already a project team member, reach out to the project team lead on Slack to add the MailChimp and reCaptcha credentials you are adding to your local `.env` file.
+9. If you're already a project team member, reach out to the project team lead on Slack to get the MailChimp and reCaptcha credentials you need to add to your local `.env` file.
 
 10. Finally, to run the project, enter in `yarn run dev` (for Windows) or `yarn run dev-mac` (for macOS, Linux). The project should start on your localhost:3010, and you can begin!
