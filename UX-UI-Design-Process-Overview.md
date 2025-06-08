@@ -1,6 +1,6 @@
 ## UX/UI Design Process Overview
 
-To keep us organized and efficient, we will be using a [Kanban Board](https://github.com/Web-Dev-Path/web-dev-path/projects/2) for the design team on Github to track issues as well as give and receive feedback on our work. 
+To keep us organized and efficient, we will be using a [Kanban Board](https://github.com/orgs/Web-Dev-Path/projects/2) for the design team on Github to track issues as well as give and receive feedback on our work. 
 
 Below is a step-by-step guide to using the board as well as a process for giving the rest of the team a chance to give feedback on your designs before it is finalized. 
 
@@ -10,7 +10,7 @@ If you have any other questions or need help navigating Github, please reach out
 
 ## Tracking Project Progress
 
-1. Start by viewing open issues in the “To Do” column on the WDP design team [project board](https://github.com/Web-Dev-Path/web-dev-path/projects/2). This list contains any open tasks that haven’t been started yet. (Be sure to check and make sure nobody is already assigned the task before you continue.)
+1. Start by viewing open issues in the “To Do” column on the WDP design team [project board](https://github.com/orgs/Web-Dev-Path/projects/2). This list contains any open tasks that haven’t been started yet. (Be sure to check and make sure nobody is already assigned the task before you continue.)
 
 2.	To choose a task to work on, simply select any open issue from the list (they are not prioritized at this time) and [assign it to yourself](#how-to-self-assign-an-issue-in-github). This way, everyone can easily see what you’re working on and if there are any other open tasks that need to be done.
 
